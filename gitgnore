@@ -1,0 +1,9 @@
+# mengabaikan direktori yang tidak akan di push
+projek_kasir/
+# mengabaikan file yang tidak  akan di push
+ index.ts
+ text.txt
+ .gitignore
+ 
+ # mengabaikan sumaua file dengan ekstensi sama
+ *.dart
